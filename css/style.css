@@ -1,0 +1,231 @@
+/*
+==========================================
+Allen Ticket Professional
+Version : v0.6
+Sprint : Dashboard Layout
+File : style.css
+==========================================
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI","Microsoft JhengHei",sans-serif;
+}
+
+body{
+    display:flex;
+    min-height:100vh;
+    background:#0f172a;
+    color:#fff;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:250px;
+    background:#111827;
+    border-right:1px solid #1f2937;
+    padding:25px;
+}
+
+.logo{
+    margin-bottom:40px;
+}
+
+.logo h2{
+    color:#38bdf8;
+    font-size:28px;
+}
+
+.logoVersion{
+    display:block;
+    margin-top:6px;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.sidebar li:hover{
+    background:#1e293b;
+}
+
+.sidebar .active{
+    background:#2563eb;
+}
+
+/* Main */
+
+.main{
+    flex:1;
+    padding:30px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.topbar h1{
+    font-size:34px;
+}
+
+#currentTime{
+    margin-top:8px;
+    color:#94a3b8;
+}
+
+.userCard{
+    background:#1e293b;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+/* Dashboard */
+
+.dashboard{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:25px;
+}
+
+.leftPanel,
+.rightPanel{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+/* Card */
+
+.card{
+    background:#1e293b;
+    border-radius:18px;
+    padding:24px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+/* Header */
+
+.cardHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+/* Button */
+
+button{
+    border:none;
+    cursor:pointer;
+    background:#2563eb;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:10px;
+    transition:.2s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Event List */
+
+.eventList{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.empty{
+    color:#94a3b8;
+    text-align:center;
+    padding:40px 0;
+}
+
+.eventItem{
+    background:#334155;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.eventItem:hover{
+    background:#475569;
+}
+
+/* Summary */
+
+.summary{
+    line-height:2;
+}
+
+.summary strong{
+    color:#38bdf8;
+}
+
+/* Countdown */
+
+.countdown{
+    font-size:32px;
+    text-align:center;
+    color:#facc15;
+    padding:25px 0;
+}
+
+/* Status */
+
+#status{
+    color:#22c55e;
+    font-size:18px;
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:800px){
+
+    body{
+
+        flex-direction:column;
+
+    }
+
+    .sidebar{
+
+        width:100%;
+
+    }
+
+}

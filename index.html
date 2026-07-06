@@ -1,0 +1,289 @@
+<!--
+==========================================
+Allen Ticket Professional
+Version : v0.6
+Sprint : Dashboard Layout
+File : index.html
+==========================================
+-->
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Allen Ticket Professional</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🎫 Allen Ticket</h2>
+
+            <span class="logoVersion">
+
+                Professional v0.6
+
+            </span>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+
+                    📊 Dashboard
+
+                </li>
+
+                <li>
+
+                    🎤 活動管理
+
+                </li>
+
+                <li>
+
+                    ❤️ 我的收藏
+
+                </li>
+
+                <li>
+
+                    🔔 通知中心
+
+                </li>
+
+                <li>
+
+                    ⚙️ 系統設定
+
+                </li>
+
+                <li>
+
+                    📈 執行紀錄
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Allen Ticket Professional
+
+                </h1>
+
+                <p id="currentTime">
+
+                    Loading...
+
+                </p>
+
+            </div>
+
+            <div class="userCard">
+
+                👤 陳佑任
+
+            </div>
+
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <!-- Left -->
+
+            <section class="leftPanel">
+
+                <div class="card">
+
+                    <div class="cardHeader">
+
+                        <h2>
+
+                            📅 活動列表
+
+                        </h2>
+
+                        <button id="addEventButton">
+
+                            ＋ 新增
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="eventList"
+                        class="eventList">
+
+                        <p class="empty">
+
+                            尚未建立任何活動
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h2>
+
+                        🚀 Allen Engine
+
+                    </h2>
+
+                    <p id="status">
+
+                        Waiting...
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Right -->
+
+            <section class="rightPanel">
+
+                <div class="card">
+
+                    <h2>
+
+                        🎤 下一場活動
+
+                    </h2>
+
+                    <div class="summary">
+
+                        <p>
+
+                            <strong>活動：</strong>
+
+                            <span id="summaryName">
+
+                                -
+
+                            </span>
+
+                        </p>
+
+                        <p>
+
+                            <strong>平台：</strong>
+
+                            <span id="summarySite">
+
+                                -
+
+                            </span>
+
+                        </p>
+
+                        <p>
+
+                            <strong>日期：</strong>
+
+                            <span id="summaryDate">
+
+                                -
+
+                            </span>
+
+                        </p>
+
+                        <p>
+
+                            <strong>時間：</strong>
+
+                            <span id="summaryTime">
+
+                                -
+
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h2>
+
+                        ⏰ 倒數計時
+
+                    </h2>
+
+                    <div
+                        id="countdown"
+                        class="countdown">
+
+                        尚未設定活動
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Scripts -->
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/eventManager.js"></script>
+
+    <script src="js/countdown.js"></script>
+
+    <script src="js/ui.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
