@@ -42,6 +42,21 @@ const App = {
 
         }
 
+        // 關閉 Modal
+        const closeModalButton = document.getElementById("closeModalButton");
+
+        if (closeModalButton) {
+
+            closeModalButton.addEventListener("click", () => {
+
+                UI.closeModal();
+
+                UI.clearForm();
+
+            });
+
+        }
+
         // 取消
         const cancelButton = document.getElementById("cancelEventButton");
 
@@ -77,27 +92,33 @@ const App = {
      */
     createEvent() {
 
-        const event = {
+        const name = document.getElementById("eventName").value.trim();
 
-            id: Date.now(),
+        const site = document.getElementById("ticketSite").value;
 
-            name: document.getElementById("eventName").value.trim(),
+        const date = document.getElementById("eventDate").value;
 
-            site: document.getElementById("ticketSite").value,
+        const time = document.getElementById("eventTime").value;
 
-            date: document.getElementById("eventDate").value,
+        if (!name || !site || !date || !time) {
 
-            time: document.getElementById("eventTime").value
-
-        };
-
-        if (event.name === "") {
-
-            alert("請輸入活動名稱");
+            alert("請填寫完整活動資訊");
 
             return;
 
         }
+
+        const event = {
+
+            name,
+
+            site,
+
+            date,
+
+            time
+
+        };
 
         EventManager.create(event);
 
@@ -105,7 +126,7 @@ const App = {
 
         UI.renderSummary();
 
-        UI.renderStatus("✅ 已建立活動：" + event.name);
+        UI.renderStatus("✅ 已建立活動：" + name);
 
         UI.closeModal();
 

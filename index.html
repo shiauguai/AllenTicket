@@ -268,6 +268,86 @@ File : index.html
 
         </section>
 
+        <div id="eventModal" class="modal hidden">
+
+            <div class="modalContent">
+
+                <div class="modalHeader">
+
+                    <h3>建立活動</h3>
+
+                    <button id="closeModalButton" type="button" class="secondaryButton">
+
+                        ✕
+
+                    </button>
+
+                </div>
+
+                <div class="formGroup">
+
+                    <label for="eventName">活動名稱 *</label>
+
+                    <input id="eventName" type="text" placeholder="請輸入活動名稱">
+
+                </div>
+
+                <div class="formGroup">
+
+                    <label for="ticketSite">平台 *</label>
+
+                    <select id="ticketSite">
+
+                        <option value="">請選擇平台</option>
+
+                        <option value="KKTIX">KKTIX</option>
+
+                        <option value="TicketMaster">TicketMaster</option>
+
+                        <option value="TixCraft">TixCraft</option>
+
+                        <option value="其他">其他</option>
+
+                    </select>
+
+                </div>
+
+                <div class="formGroup">
+
+                    <label for="eventDate">日期 *</label>
+
+                    <input id="eventDate" type="date">
+
+                </div>
+
+                <div class="formGroup">
+
+                    <label for="eventTime">時間 *</label>
+
+                    <input id="eventTime" type="time">
+
+                </div>
+
+                <div class="modalActions">
+
+                    <button id="cancelEventButton" type="button" class="secondaryButton">
+
+                        取消
+
+                    </button>
+
+                    <button id="saveEventButton" type="button">
+
+                        建立活動
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </main>
 
     <!-- Scripts -->

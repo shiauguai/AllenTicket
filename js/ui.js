@@ -79,17 +79,37 @@ const UI = {
 
         const event = EventManager.getCurrent();
 
-        document.getElementById("summaryName").textContent =
-            event ? event.name : "-";
+        const summaryName = document.getElementById("summaryName");
 
-        document.getElementById("summarySite").textContent =
-            event ? event.site : "-";
+        const summarySite = document.getElementById("summarySite");
 
-        document.getElementById("summaryDate").textContent =
-            event ? event.date : "-";
+        const summaryDate = document.getElementById("summaryDate");
 
-        document.getElementById("summaryTime").textContent =
-            event ? event.time : "-";
+        const summaryTime = document.getElementById("summaryTime");
+
+        if (summaryName) {
+
+            summaryName.textContent = event ? event.name : "-";
+
+        }
+
+        if (summarySite) {
+
+            summarySite.textContent = event ? event.site : "-";
+
+        }
+
+        if (summaryDate) {
+
+            summaryDate.textContent = event ? event.date : "-";
+
+        }
+
+        if (summaryTime) {
+
+            summaryTime.textContent = event ? event.time : "-";
+
+        }
 
     },
 
@@ -137,13 +157,37 @@ const UI = {
      */
     clearForm() {
 
-        document.getElementById("eventName").value = "";
+        const eventName = document.getElementById("eventName");
 
-        document.getElementById("ticketSite").selectedIndex = 0;
+        const ticketSite = document.getElementById("ticketSite");
 
-        document.getElementById("eventDate").value = "";
+        const eventDate = document.getElementById("eventDate");
 
-        document.getElementById("eventTime").value = "";
+        const eventTime = document.getElementById("eventTime");
+
+        if (eventName) {
+
+            eventName.value = "";
+
+        }
+
+        if (ticketSite) {
+
+            ticketSite.selectedIndex = 0;
+
+        }
+
+        if (eventDate) {
+
+            eventDate.value = "";
+
+        }
+
+        if (eventTime) {
+
+            eventTime.value = "";
+
+        }
 
     }
 
